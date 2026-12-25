@@ -12,7 +12,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/esvyl.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/esvyl.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -33,7 +33,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/fendrix.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/fendrix.js",
       "enabled": true,
       "formats": [
         "m3u8"
@@ -77,7 +77,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/jhaeros.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/jhaeros.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -101,7 +101,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/karnis.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/karnis.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -126,7 +126,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/kethrax.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/kethrax.js",
       "enabled": true,
       "formats": [
         "mp4",
