@@ -138,5 +138,30 @@
         "it"
             ]
     }
+	{
+      "id": "arabseed",
+      "name": "arabseed.",
+      "description": "arabseed •ARABIC",
+      "version": "1.6.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/karnis.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "disabledPlatforms": [
+        "ios"
+      ]
+    }		
   ]
 }
