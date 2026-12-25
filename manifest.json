@@ -137,7 +137,7 @@
         "en",
         "it"
             ]
-    }
+    },
 	{
       "id": "arabseed",
       "name": "arabseed.",
@@ -159,9 +159,7 @@
         "en",
         "hi"
       ],
-      "disabledPlatforms": [
-        "ios"
-      ]
-    }		
+      "hasSettings": true
+    }
   ]
 }
