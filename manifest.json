@@ -53,7 +53,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/fyron.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/fyron.js",
       "enabled": true,
       "formats": [
         "m3u8",
