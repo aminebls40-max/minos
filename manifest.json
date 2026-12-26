@@ -150,6 +150,90 @@
       ]
     },
 	{
+      "id": "krmzy",
+      "name": "krmzy.",
+      "description": "Krmzy (krmzy.org) — Turkish subtitled & dubbed drama series and latest episodes via ArabHD, Youdboox, and Estream.",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/krmzy.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+	{
+      "id": "stardima",
+      "name": "stardima.",
+      "description": "StarDima (watch.stardima.com.im) — Arabic-dubbed cartoons, anime movies, and multi-season family series.",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/stardima.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+	{
+      "id": "txcima",
+      "name": "txcima.",
+      "description": "TXCima / Taxi Elcima (1xb.txcima.com) — Arabic, foreign, Turkish, Asian, and anime movies & series with multi-server MP4/HLS.",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/txcima.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+	{
+      "id": "qfilm",
+      "name": "qfilm.",
+      "description": "QFilm & Q-Drama (hd.qfilm.tv / hd.q-drama.com) — Arabic, Egyptian, Gulf, Ramadan, Turkish, Asian, and foreign movies & series with MP4Plus, Uqload, and LiiiVideo HLS playback.",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/qfilm.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+	{
       "id": "akwam",
       "name": "akwam.",
       "description": "Arabic tv & Series",
