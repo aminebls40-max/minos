@@ -111,8 +111,8 @@
       ]
     },
 		{
-      "id": "EgyBeest",
-      "name": "EgyBeest",
+      "id": "Faselhd",
+      "name": "Faselhd",
       "description": "full Arabic catalog: movies, series & anime, HLS/MP4 via the app's own API with token attestation (~5-10s)",
       "version": "1.0.0",
       "author": "Aminebls",
@@ -120,7 +120,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/egybeest.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/faselhd.js",
       "enabled": true,
       "formats": [
         "mp4",
