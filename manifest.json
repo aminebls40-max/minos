@@ -45,7 +45,49 @@
 		"en"
       ]
     },
-    {
+	 {
+      "id": "arabfleex",
+      "name": "arabfleex.",
+      "description": "arabfleex arabic",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/arabfleex.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+	 {
+      "id": "topcinema",
+      "name": "topcinema.",
+      "description": "topcinema arabic",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/topcinema.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+	{
       "id": "akwam",
       "name": "akwam.",
       "description": "Arabic tv & Series",
