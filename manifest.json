@@ -41,8 +41,7 @@
       ],
       "logo": "",
       "contentLanguage": [
-        "ar"
-		"en"
+        "en"
       ]
     },
 	 {
@@ -107,7 +106,8 @@
       "contentLanguage": [
         "ar",
         "en"
-		  ]
-	  }
+		],
+      "hasSettings": true
+    }
   ]
 }
