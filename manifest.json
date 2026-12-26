@@ -233,10 +233,73 @@
         "ar"
       ]
     },
+		{
+      "id": "moviebox",
+      "name": "moviebox.",
+      "description": "MovieBox Arabic — Arabic-oriented MovieBox movies and series with Arabic audio preference and subtitles.",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/moviebox.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+		{
+      "id": "yacinetv",
+      "name": "yacinetv.",
+      "description": "Yacine TV — Live Arabic, beIN Sports, Alkass, MBC, Kids, and entertainment TV channels via HLS playback.",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/yacinetv.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+		{
+      "id": "nnnnn",
+      "name": "qfilm.",
+      "description": "QFilm & Q-Drama (hd.qfilm.tv / hd.q-drama.com) — Arabic, Egyptian, Gulf, Ramadan, Turkish, Asian, and foreign movies & series with MP4Plus, Uqload, and LiiiVideo HLS playback.",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/qfilm.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
 	{
       "id": "akwam",
       "name": "akwam.",
-      "description": "Arabic tv & Series",
+      "description": "Akwam (akwam.ss) — Massive Arabic, foreign, Turkish, Asian, and anime library with direct headerless 480p/720p/1080p BluRay & WEB-DL MP4 playback.",
       "version": "1.1.0",
       "author": "Aminebls",
       "supportedTypes": [
