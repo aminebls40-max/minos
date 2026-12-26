@@ -111,8 +111,8 @@
       ]
     },
 		{
-      "id": "111477",
-      "name": "111477",
+      "id": "aflaam",
+      "name": "aflaam.",
       "description": "full Arabic catalog: movies, series & anime, HLS/MP4 via the app's own API with token attestation (~5-10s)",
       "version": "1.0.0",
       "author": "Aminebls",
@@ -120,7 +120,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/111477.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/aflaam.js",
       "enabled": true,
       "formats": [
         "mp4",
