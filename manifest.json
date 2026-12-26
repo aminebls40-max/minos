@@ -24,27 +24,6 @@
       ]
     },
 	 {
-      "id": "arabfleex",
-      "name": "arabfleex.",
-      "description": "ArabFleex (arabflix.icu) — Arabic & foreign movies and series with progressive MP4 (320p-1080p) and HLS playback.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/arabfleex.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-	 {
       "id": "topcinema",
       "name": "topcinema.",
       "description": "TopCinema (topcineema.co) — Arabic-subtitled foreign movies and multi-season series with MP4 and HLS playback.",
@@ -55,69 +34,6 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/topcinema.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-	 {
-      "id": "shooflive",
-      "name": "shooflive.",
-      "description": "shooflive arabic",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/shooflive.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-	{
-      "id": "Esheeeq",
-      "name": "Esheeeq.",
-      "description": "Esheeeq (esheeeq.my) — Arabic-subtitled & dubbed Turkish drama movies and series with MP4 and HLS streams.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/esheeeq.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-	{
-      "id": "shoofvod",
-      "name": "shoofvod.",
-      "description": "ShoofVod (shoofvod.com) — Arabic movies, Ramadan dramas, and classic series via Bokra CDN MP4 and HLS playback",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/shoofvod.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -150,90 +66,6 @@
       ]
     },
 	{
-      "id": "krmzy",
-      "name": "krmzy.",
-      "description": "Krmzy (krmzy.org) — Turkish subtitled & dubbed drama series and latest episodes via ArabHD, Youdboox, and Estream.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/krmzy.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-	{
-      "id": "stardima",
-      "name": "stardima.",
-      "description": "StarDima (watch.stardima.com.im) — Arabic-dubbed cartoons, anime movies, and multi-season family series.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/stardima.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-	{
-      "id": "txcima",
-      "name": "txcima.",
-      "description": "TXCima / Taxi Elcima (1xb.txcima.com) — Arabic, foreign, Turkish, Asian, and anime movies & series with multi-server MP4/HLS.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/txcima.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-	{
-      "id": "qfilm",
-      "name": "qfilm.",
-      "description": "QFilm & Q-Drama (hd.qfilm.tv / hd.q-drama.com) — Arabic, Egyptian, Gulf, Ramadan, Turkish, Asian, and foreign movies & series with MP4Plus, Uqload, and LiiiVideo HLS playback.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/qfilm.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-		{
       "id": "moviebox",
       "name": "moviebox.",
       "description": "MovieBox Arabic — Arabic-oriented MovieBox movies and series with Arabic audio preference and subtitles.",
@@ -244,48 +76,6 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/moviebox.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-		{
-      "id": "yacinetv",
-      "name": "yacinetv.",
-      "description": "Yacine TV — Live Arabic, beIN Sports, Alkass, MBC, Kids, and entertainment TV channels via HLS playback.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/yacinetv.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-		{
-      "id": "nnnnn",
-      "name": "qfilm.",
-      "description": "QFilm & Q-Drama (hd.qfilm.tv / hd.q-drama.com) — Arabic, Egyptian, Gulf, Ramadan, Turkish, Asian, and foreign movies & series with MP4Plus, Uqload, and LiiiVideo HLS playback.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/qfilm.js",
       "enabled": true,
       "formats": [
         "mp4",
