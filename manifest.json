@@ -23,124 +23,6 @@
         "en"
       ]
     },
-<<<<<<< HEAD
-=======
-    {
-      "id": "fendrix",
-      "name": "Fendrix.",
-      "description": "Cinejoy • Up-to 2160p • Mainstream",
-      "version": "1.6.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/fendrix.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "fyron",
-      "name": "Fyron.",
-      "description": "KissKH • K-Drama • Anime",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/fyron.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "hi",
-        "zh",
-        "ko"
-      ]
-    },
-    {
-      "id": "jhaeros",
-      "name": "Jhaeros.",
-      "description": "MovieLinkBD • Up-to 2160p • Mainstream • Regional",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/jhaeros.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "hi",
-        "ta",
-        "te"
-      ]
-    },
-    {
-      "id": "karnis",
-      "name": "Karnis.",
-      "description": "Castle • 1080p • Mainstream • Regional",
-      "version": "1.6.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/karnis.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "hi"
-      ],
-      "disabledPlatforms": [
-        "ios"
-      ]
-    },
-    {
-      "id": "kethrax",
-      "name": "Kethrax.",
-      "description": "VixSrc • Italian & English",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/kethrax.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "it"
-            ]
-    },
->>>>>>> 0e95075bb321ec55069704ec52b7c4bbcc15ff59
 	{
       "id": "arabseed",
       "name": "arabseed.",
@@ -159,7 +41,6 @@
       ],
       "logo": "",
       "contentLanguage": [
-<<<<<<< HEAD
         "ar"
 		"en"
       ]
@@ -185,12 +66,6 @@
         "ar",
         "en"
             ]
-=======
-        "en",
-        "hi"
-      ],
-      "hasSettings": true
->>>>>>> 0e95075bb321ec55069704ec52b7c4bbcc15ff59
     }
   ]
 }
