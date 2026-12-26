@@ -87,6 +87,48 @@
       ]
     },
 	{
+      "id": "Esheeeq",
+      "name": "Esheeeq.",
+      "description": "Esheeeq (esheeeq.my) — Arabic-subtitled & dubbed Turkish drama movies and series with MP4 and HLS streams.",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/esheeeq.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+	{
+      "id": "shoofvod",
+      "name": "shoofvod.",
+      "description": "ShoofVod (shoofvod.com) — Arabic movies, Ramadan dramas, and classic series via Bokra CDN MP4 and HLS playback",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/shoofvod.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+	{
       "id": "akwam",
       "name": "akwam.",
       "description": "Arabic tv & Series",
