@@ -5,7 +5,7 @@
     {
       "id": "arabseed",
       "name": "arabseed.",
-      "description": "Arabic tv & Series",
+      "description": "ArabSeed (myseed.sbs / arabseed) — Arabic & foreign movies and series with direct 480p/720p/1080p MP4 downloads and watch gateway.",
       "version": "1.0.0",
       "author": "Aminebls",
       "supportedTypes": [
@@ -20,13 +20,13 @@
       ],
       "logo": "",
       "contentLanguage": [
-        "en"
+        "ar"
       ]
     },
 	 {
       "id": "arabfleex",
       "name": "arabfleex.",
-      "description": "arabfleex arabic",
+      "description": "ArabFleex (arabflix.icu) — Arabic & foreign movies and series with progressive MP4 (320p-1080p) and HLS playback.",
       "version": "1.1.0",
       "author": "Aminebls",
       "supportedTypes": [
@@ -41,13 +41,13 @@
       ],
       "logo": "",
       "contentLanguage": [
-        "en"
+        "ar"
       ]
     },
 	 {
       "id": "topcinema",
       "name": "topcinema.",
-      "description": "topcinema arabic",
+      "description": "TopCinema (topcineema.co) — Arabic-subtitled foreign movies and multi-season series with MP4 and HLS playback.",
       "version": "1.1.0",
       "author": "Aminebls",
       "supportedTypes": [
@@ -62,7 +62,7 @@
       ],
       "logo": "",
       "contentLanguage": [
-        "en"
+        "ar"
       ]
     },
 	 {
@@ -83,7 +83,7 @@
       ],
       "logo": "",
       "contentLanguage": [
-        "en"
+        "ar"
       ]
     },
 	{
