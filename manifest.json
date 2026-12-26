@@ -2,6 +2,27 @@
   "name": "AMINEBLS ARABIC",
   "version": "1.0.0",
   "scrapers": [
+      {
+      "id": "cinemabox",
+      "name": "CinemaBox",
+      "description": "Cinema Box (cinema.albox.co) — movies & series, Arabic subtitles, split-season auto-matching, MP4 480p/720p/1080p (~5s)",
+      "version": "1.5",
+      "author": "mo7AmMeD64",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/cinemabox.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cinema.albox.co&sz=256",
+      "contentLanguage": [
+        "en",
+        "ar"
+      ]
+    },
     {
       "id": "arabseed",
       "name": "arabseed.",
@@ -20,6 +41,7 @@
       ],
       "logo": "",
       "contentLanguage": [
+        "en",
         "ar"
       ]
     },
@@ -41,6 +63,7 @@
       ],
       "logo": "",
       "contentLanguage": [
+        "en",
         "ar"
       ]
     },
@@ -62,6 +85,7 @@
       ],
       "logo": "",
       "contentLanguage": [
+        "en",
         "ar"
       ]
     },
@@ -83,6 +107,7 @@
       ],
       "logo": "",
       "contentLanguage": [
+        "en",
         "ar"
       ]
     },
@@ -104,8 +129,8 @@
       ],
       "logo": "",
       "contentLanguage": [
-        "ar",
-        "en"
+        "en",
+        "ar"
 		],
       "hasSettings": true
     }
