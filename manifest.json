@@ -65,7 +65,8 @@
       "contentLanguage": [
         "ar",
         "en"
-		  ]
-	  }
+		],
+      "hasSettings": true
+    }
   ]
 }
