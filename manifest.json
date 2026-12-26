@@ -3,27 +3,6 @@
   "version": "1.0.0",
   "scrapers": [
     {
-      "id": "esvyl",
-      "name": "Esvyl.",
-      "description": "VidBolt • Up-to 2160p • Mainstream • Anime",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/esvyl.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-	{
       "id": "arabseed",
       "name": "arabseed.",
       "description": "Arabic tv & Series",
@@ -76,6 +55,27 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/topcinema.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+	 {
+      "id": "shooflive",
+      "name": "shooflive.",
+      "description": "shooflive arabic",
+      "version": "1.1.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/shooflive.js",
       "enabled": true,
       "formats": [
         "mp4",
