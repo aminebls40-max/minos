@@ -110,7 +110,7 @@
         "ar"
       ]
     },
-		{
+	{
       "id": "aflaam",
       "name": "aflaam.",
       "description": "full Arabic catalog: movies, series & anime, HLS/MP4 via the app's own API with token attestation (~5-10s)",
@@ -121,6 +121,27 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/aflaam.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cima-cloud.com&sz=256",
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+	{
+      "id": "egywatch",
+      "name": "egywatch.",
+      "description": "full Arabic catalog: movies, series & anime, HLS/MP4 via the app's own API with token attestation (~5-10s)",
+      "version": "1.0.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/egywatch.js",
       "enabled": true,
       "formats": [
         "mp4",
